@@ -3,7 +3,7 @@
 写真を1枚ずつ編集して、サイズを小さくしたり JPEG / PNG に変換したりできるWebアプリです。
 切り取りや回転、写り込んだ個人情報のぼかし、文字入れをして、SNSへの投稿やメールでの送信の前に画像を整えるのに便利です。
 
-**▶ アプリを開く: https://trendgoing-stack.github.io/image-tool/**
+**▶ アプリを開く: https://image-tool.trend-going.workers.dev/**
 
 登録やログインは不要です。無料で使えます。
 
