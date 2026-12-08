@@ -8,7 +8,7 @@
  *  3. 画面に「更新があります」を出し、タップされたら新しい SW に切り替えて再読み込みする
  *  4. 切り替わった SW が古いバージョンのキャッシュを削除する
  */
-const VERSION = '0.6.1'
+const VERSION = '0.6.2'
 const CACHE_PREFIX = 'image-tool-'
 const CACHE_NAME = `${CACHE_PREFIX}v${VERSION}`
 
@@ -82,10 +82,12 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     (async () => {
       const cache = await caches.open(CACHE_NAME)
-      // ページの表示は常にキャッシュ済みの index.html を返す
+      // ページの表示は常にキャッシュ済みのトップページを返す。
+      // './index.html' は使わない：Cloudflare は /index.html を / へ転送するため、
+      // その応答をページ表示に返すとブラウザがエラーにする
       const cached =
         request.mode === 'navigate'
-          ? await cache.match('./index.html')
+          ? await cache.match('./')
           : await cache.match(request, { ignoreSearch: true })
       if (cached) return cached
       return fetch(request)
