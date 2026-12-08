@@ -1,7 +1,7 @@
 # 実機確認チェックリスト
 
 iPhone（iOS 17以降）の Safari で確認します。Service Worker は HTTPS でないと動かないため、
-GitHub Pages（https://trendgoing-stack.github.io/image-tool/ ）に push してから確認してください。
+push して、公開 URL（https://image-tool.trend-going.workers.dev/ ）で確認してください。
 
 確認前に、画面のいちばん下の**バージョン番号**が push したものと同じか確認します。
 違う場合は、画面上部の「更新があります」をタップするか、しばらく待ってから開き直してください。
